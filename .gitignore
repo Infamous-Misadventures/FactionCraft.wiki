@@ -1,0 +1,12 @@
+# Default ignored files
+/shelf/
+/.idea/workspace.xml
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+*.xml
+*.pb
+.idea

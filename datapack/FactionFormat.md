@@ -1,6 +1,6 @@
-#Faction Format
+# Faction Format
 Here you will find a descript on how to configure 1 complete faction file. Be aware that many fields are optional. Leaving them out will select a sensible default, often equal to the vanilla raid.
-##Fields
+## Fields
 - `name`: The resource location of the current file. Should be something like `namespace:filename`, where namespace is the namespace folder in which the file with this filename exists.
 - `replace`: If this file should replace all other definitions. Use this to to completely change a faction. if this is false, only boost config and entities will be joined  
 - `banner`: Optional, a banner pattern NBT that is used as the banner carried by leader mobs. See below for an example
@@ -19,7 +19,7 @@ Here you will find a descript on how to configure 1 complete faction file. Be aw
   - `blacklist`: Optional, list of boosts that entities from this faction can not receive.
 - `entities`: A list of [FactionEntityTypes](FactionEntityTypeFormat).
 
-##vanilla.json
+## vanilla.json
 Example of vanilla.json. As boosts are not in vanilla, these are left out.
 ```json
 {
