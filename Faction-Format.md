@@ -16,7 +16,7 @@ Here you will find a descript on how to configure 1 complete faction file. Be aw
   - **mandatory**: Optional, list of boosts applied to all entities of this faction. 
   - **whitelist**: Optional, list of boosts from which entities from this faction can choose. If empty, allows all with a [rarity](Boosts#Rarity).
   - **blacklist**: Optional, list of boosts that entities from this faction can not receive.
-- **entities**: A list of [FactionEntityTypes](Faction-Entity-Type-Format).
+- **entities**: A list of [FactionEntityTypes](Faction-Entity-Type-Format.md).
 
 ## Vanilla Example
 Example of `vanilla.json`. As boosts are not in vanilla, these are left out.

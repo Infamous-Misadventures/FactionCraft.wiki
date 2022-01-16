@@ -1,4 +1,4 @@
-Here you will find a descript on how to configure 1 entity type for use within a [Faction Format](Faction-Format). Be aware that many fields are optional. Leaving them out will select a sensible default.
+Here you will find a descript on how to configure 1 entity type for use within a [Faction Format](Faction-Format.md). Be aware that many fields are optional. Leaving them out will select a sensible default.
 ## Fields
 - **entity_type**: The resource location of an entity in the format of `namespace:location`.
 - **weight**: A number which determines how likely this entity is to appear.
@@ -15,4 +15,4 @@ Here you will find a descript on how to configure 1 entity type for use within a
 Different Faction Entity Types can be created for the same Minecraft Entity Type. For example, you could create a standard Zombie as a soldier, or a zombie with a mandatory diamond armor boost as a more rare later wave entity. It could also be used to create both different skeleton types, one with a sword and one with a bow.
 
 ## Example
-See [Faction Format](Faction-Format#Vanilla Example)
+See [Faction Format](Faction-Format.md#Vanilla Example)
