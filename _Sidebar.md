@@ -1,1 +1,13 @@
-Custom sidebar
+- **[Home](Home)**
+- **Gameplay**
+  - **[Patrols](Patrols)**
+  - **[Raids](Raids)**
+  - **[Boosts](Boosts)**
+  - **[Strength Calculations](Strength)**
+- **[Config File](FactionCraft-Config)**
+- **[Datapacks](Datapack-Format)**
+  - **[Faction Format](Faction-Format)**
+  - **[Faction Entity Type Format](Faction-Entity-Type-Format)**
+  - **[Boost Format](Boost-Format)**
+- **[Commands](Commands)**
+- **[Streamers](Streamers)**
