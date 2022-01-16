@@ -10,9 +10,9 @@ FactionCraft's namespace is faction_craft. In this namespace we have added some 
 ### Minecraft Namespace
 The Minecraft Namespace is used to create a close to faithful rendition of the vanilla raids. That way you can add FactionCraft without any knowledge of modpacks and still get to enjoy the new scaling difficulties that it brings.
 ### Other Mods
-All mods can add their own unique stuff to this mod, by simply adding new files in their own datapack format. Modpack makers do not need to worry about this affecting their carefully crafted modpack, these files can be disabled/adjusted both by using a replacing datapack file or by excluding them in the [Config File](Config).
+All mods can add their own unique stuff to this mod, by simply adding new files in their own datapack format. Modpack makers do not need to worry about this affecting their carefully crafted modpack, these files can be disabled/adjusted both by using a replacing datapack file or by excluding them in the [Config File](FactionCraft-Config).
 
 ## Formats
 - [FactionFormat](Faction-Format) describes how to create one specific faction
-- [FactionEntityTypeFormat](FactionEntityTypeFormat) describes how to configure each of a faction's entities
-- [BoostFormat](BoostFormat) describes how to configure boosts
+- [FactionEntityTypeFormat](Faction-Entity-Type-Format) describes how to configure each of a faction's entities
+- [BoostFormat](Boost-Format) describes how to configure boosts
