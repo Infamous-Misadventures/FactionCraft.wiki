@@ -1,3 +1,4 @@
+#Home
 ![FactionCraft Logo](/assets/logo.png "FactionCraft Logo")
 FactionCraft brings minecraft to life by adding factions, fully customizable through datapack.
 
