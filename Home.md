@@ -1,5 +1,4 @@
-# Home
-![FactionCraft Logo](/assets/logo.png "FactionCraft Logo")
+![](https://github.com/Patrigan/FactionCraft/blob/master/images/logo.png "FactionCraft Logo")
 FactionCraft brings minecraft to life by adding factions, fully customizable through datapack.
 
 # Patrols & Raids

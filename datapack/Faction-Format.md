@@ -1,4 +1,3 @@
-# Faction Format
 Here you will find a descript on how to configure 1 complete faction file. Be aware that many fields are optional. Leaving them out will select a sensible default, often equal to the vanilla raid.
 ## Fields
 - `name`: The resource location of the current file. Should be something like `namespace:filename`, where namespace is the namespace folder in which the file with this filename exists.

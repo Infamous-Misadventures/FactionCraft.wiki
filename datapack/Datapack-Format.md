@@ -1,4 +1,3 @@
-# Datapack Format
 Most of FactionCraft's content is added through a unique datapack format. Modpack makers can fully customize how factions look and behave through easy to understand datapacks. Adding the datapack works exactly as it does in vanilla minecraft, so it shouldn't pose too much troubles.
 
 ## Datapacks?
@@ -14,6 +13,6 @@ The Minecraft Namespace is used to create a close to faithful rendition of the v
 All mods can add their own unique stuff to this mod, by simply adding new files in their own datapack format. Modpack makers do not need to worry about this affecting their carefully crafted modpack, these files can be disabled/adjusted both by using a replacing datapack file or by excluding them in the [Config File](Config).
 
 ## Formats
-- [FactionFormat](FactionFormat) describes how to create one specific faction
+- [FactionFormat](Faction-Format) describes how to create one specific faction
 - [FactionEntityTypeFormat](FactionEntityTypeFormat) describes how to configure each of a faction's entities
 - [BoostFormat](BoostFormat) describes how to configure boosts
