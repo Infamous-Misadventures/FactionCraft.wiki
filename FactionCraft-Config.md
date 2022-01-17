@@ -15,6 +15,7 @@ For the most up to date list, always refer to the contents of the .toml file.
 - **waveTargetStrengthSpread** The amount the the target strength can fluctuate per wave. Default 0.1
 - **startingWaveMultiplier**: The multiplier for the target strength for the first wave. 1.0 disables Starting wave multiplier. Default 0.5
 - **multiplierIncreasePerWave**: The amount the multiplier for the target strength increases per wave. 0.0 removes increase per wave. Default 0.15
+- **multiplierIncreasePerBadOmen**: The multiplier per bad omen level for the target strength. 0.0 removes increase Bad Omen impact. Default 0.1
 
 ## Village Raid Target Calculations
 - **villageRaidVillagerWeight**: The amount that 1 villager adds to the strength of a village. Default 1
