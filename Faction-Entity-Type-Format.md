@@ -6,9 +6,10 @@ Here you will find a descript on how to configure 1 entity type for use within a
 - **rank**: One of `soldier`, `captain`, `general`, `support`, `leader`. See [Faction Ranks](Faction-Ranks).
 - **maximum_rank**: One of `soldier`, `captain`, `general`, `support`, `leader`. Support mobs can not promote and therefore should have `support` here. 
 - **boosts**: Configuration for how this mob can receive boosts. These 3 lists are always combined with the lists from the faction's config.
-    - **mandatory**: Optional, list of boosts applied to all instances of this entity.
-    - **whitelist**: Optional, list of boosts from which instances of this entity. can choose. If empty, allows all with a [rarity](Boosts#Rarity).
-    - **blacklist**: Optional, list of boosts that instances of this entity. can not receive.
+  - **mandatory**: Optional, list of boosts applied to all instances of this entity.
+  - **whitelist**: Optional, list of boosts from which instances of this entity. can choose. If empty, allows all with a [rarity](Boosts#Rarity).
+  - **blacklist**: Optional, list of boosts that instances of this entity. can not receive.
+  - **rarity_overrides**: Optional, list of boosts that should have a different rarity for instances of this entity.
 - **minimum_wave**: The first wave this entity type can appear in.
 
 ## Notes
