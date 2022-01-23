@@ -13,14 +13,14 @@ For the most up to date list, always refer to the contents of the .toml file.
 - **numberWavesNormal**: The number of waves for Normal difficulty. Default 4
 - **numberWavesHard**: The number of waves for Hard difficulty. Default 6
 - **waveTargetStrengthSpread** The amount the the target strength can fluctuate per wave. Default 0.1
-- **startingWaveMultiplier**: The multiplier for the target strength for the first wave. 1.0 disables Starting wave multiplier. Default 0.5
+- **baseWaveMultiplier**: The multiplier for the target strength for the first wave. 1.0 disables Starting wave multiplier. Default 0.6
 - **multiplierIncreasePerWave**: The amount the multiplier for the target strength increases per wave. 0.0 removes increase per wave. Default 0.15
 - **multiplierIncreasePerBadOmen**: The multiplier per bad omen level for the target strength. 0.0 removes increase Bad Omen impact. Default 0.1
 
 ## Village Raid Target Calculations
 - **villageRaidVillagerWeight**: The amount that 1 villager adds to the strength of a village. Default 1
 - **villageRaidIronGolemWeight**: The amount that 1 Iron Golem adds to the strength of a village. Default 2
-- **villageRaidTargetStrengthMultiplier**: Applied to the target strength of the village, multiplies the target strength and rounds down. Vanilla villages have a target strength between 10 and 20. Default 1.0F
+- **villageRaidTargetStrengthMultiplier**: Applied to the target strength of the village, multiplies the target strength and rounds down. Vanilla villages have a target strength between 6 and 16. Default 1.0F
 - **villageRaidAdditionalWaveChance**: Additional waves is calulcated by applying this value to target strength of the village. Default 0.08F
 
 ## Patrols Config

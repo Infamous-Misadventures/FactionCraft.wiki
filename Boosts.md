@@ -2,9 +2,32 @@ Boosts have been added to give small upgrades to mobs and make them more dangero
 
 ## Vanilla Boosts
 Following Boosts have all been defined in the `minecraft` namespace. Their intent is to offer a base set of vanilla boosts.
-- **Attributes**
-  - 
-- ****:
+- **Attributes**: All attributes increase the target strength by 1.
+  - *attribute/generic.armor*: Common, increases natural armor by 1.
+  - *attribute/generic.armor_toughness*: Very rare, Increases natural armor toughness by 1 
+  - *attribute/generic.attack_damage*: Common, increases attack damage by 1.
+  - *attribute/generic.attack_knockback*: Uncommon, increases attack knockback by 0.15.
+  - *attribute/generic.attack_speed*: Uncommon, increases attack speed by 0.1.
+  - *attribute/generic.flying_speed*: Common, increases flying speed by 0.1.
+  - *attribute/generic.knockback_resistance*: Uncommon, increases knockback resistance by 0.1.
+  - *attribute/generic.max_health*: Common, increases max health by 1.
+  - *attribute/generic.movement_speed*: Common, increases movement speed by 0.1.
+- **Armor**: Lets the entity wear an armor. Only one armor boost can be applied.
+  - *armor/leather*: Unommon,  A full set of leather armor.
+  - *armor/iron*: Rare, A full set of iron armor.
+  - *armor/diamond*: Very rare, A full set of diamond armor.
+- **Hand**: Lets the entity wear a weapon. One in mainhand and one in offhand, vanilla only creates a mainhand boost, as there is no AI for offhand items.
+  - *hand/iron_sword*: Uncommon, makes the unit hold an iron sword.
+  - *hand/diamond_sword*: Very rare, makes the unit hold a diamond sword.
+  - *hand/iron_axe*: Uncommon, makes the unit hold an iron axe.
+  - *hand/diamond_axe*: Very rare, makes the unit hold a diamond axe.
+- **Mount**: Lets the character ride a mount. All vanilla mount boosts have a rarity of 0. Use a rarity override to access them. 
+  - *horse*
+  - *skeleton_horse*
+  - *zombie_horse*
+  - *ravager*: The only vanilla mount boost that expects the ravager to already have spawned as part of the raid. This due to the strength of the ravager.
+- **Special**: Special boosts that have a more unique effect. Usually should have none rarity.
+  - *special/leather_daylight_protection*: Used to protect burning entities from the sunlight. Gives them an undroppable, unbreakable leather helmet and changes their AI to no longer flee the sun. The helmet can be replaced by an armor boost.
 
 ## Rarity
 All boosts are assigned a default rarity. This rarity translates into a weight, used with a weighted randomizer to choose which random boost to apply. Following rarities are recognized:
@@ -13,4 +36,11 @@ All boosts are assigned a default rarity. This rarity translates into a weight, 
 - **rare**: *Weight: 2*
 - **very_rare**: *Weight: 1*
 - **none**: *Weight: 0*, this special case can NEVER be randomly assigned. You either have to make it a mandatory boost or override its rarity. Useful for making more unique boosts that should only apply to a specific mob or faction. For example, a unique set of armor.
+
 ## Distribution Type
+Every faction has a boost distribution type. This determines how the boosts should be distributed among their units.
+- **random**: Boosts are applied completely random.
+- **uniform_all**: A boost is selected at random and then applied to all entities in the party.
+- **uniform_type**: A boost is selected at random and then applied to specific entities in the party.
+Following distribution types are not implemented but planned for a future release:
+- **
