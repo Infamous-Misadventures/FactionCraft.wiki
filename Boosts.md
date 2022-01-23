@@ -42,5 +42,3 @@ Every faction has a boost distribution type. This determines how the boosts shou
 - **random**: Boosts are applied completely random.
 - **uniform_all**: A boost is selected at random and then applied to all entities in the party.
 - **uniform_type**: A boost is selected at random and then applied to specific entities in the party.
-Following distribution types are not implemented but planned for a future release:
-- **
