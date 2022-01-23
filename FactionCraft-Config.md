@@ -6,9 +6,9 @@ For the most up to date list, always refer to the contents of the .toml file.
 
 ## Standard Raid Calculations
 - **disableFactionRaids**: Disables faction raids. Default false
-- **targetStrengthDifficultyMultiplierEasy**: The multiplier applied to target strength for Easy difficulty. 1.0 disables difficulty based multipliers. Default 0.9
-- **targetStrengthDifficultyMultiplierNormal**: The multiplier applied to target strength for Normal difficulty. 1.0 disables difficulty based multipliers. Default 1.0
-- **targetStrengthDifficultyMultiplierHard**: The multiplier applied to target strength for Hard difficulty. 1.0 disables difficulty based multipliers. Default 1.1
+- **targetStrengthDifficultyMultiplierEasy**: The multiplier applied to target strength for Easy difficulty. 0 disables difficulty based multipliers. Default -0.1
+- **targetStrengthDifficultyMultiplierNormal**: The multiplier applied to target strength for Normal difficulty. 0 disables difficulty based multipliers. Default 0.0
+- **targetStrengthDifficultyMultiplierHard**: The multiplier applied to target strength for Hard difficulty. 0 disables difficulty based multipliers. Default 0.1
 - **numberWavesEasy**: The number of waves for Easy difficulty. Default 2
 - **numberWavesNormal**: The number of waves for Normal difficulty. Default 4
 - **numberWavesHard**: The number of waves for Hard difficulty. Default 6
@@ -22,6 +22,9 @@ For the most up to date list, always refer to the contents of the .toml file.
 - **villageRaidIronGolemWeight**: The amount that 1 Iron Golem adds to the strength of a village. Default 2
 - **villageRaidTargetStrengthMultiplier**: Applied to the target strength of the village, multiplies the target strength and rounds down. Vanilla villages have a target strength between 6 and 16. Default 1.0F
 - **villageRaidAdditionalWaveChance**: Additional waves is calulcated by applying this value to target strength of the village. Default 0.08F
+
+## Player Raid Target Calculations
+- **playerRaidTargetStrengthMultiplier**: Applied to the target strength of the player, multiplies the target strength and rounds down. Default 1.0F
 
 ## Patrols Config
 - **disableFactionPatrols**: Disables faction patrols (and such, faction raids). Default false.

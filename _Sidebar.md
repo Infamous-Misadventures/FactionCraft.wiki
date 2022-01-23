@@ -10,4 +10,5 @@
   - **[Faction Entity Type Format](Faction-Entity-Type-Format)**
   - **[Boost Format](Boost-Format)**
 - **[Commands](Commands)**
+- **[Events](Events)**
 - **[Streamers](Streamers)**
