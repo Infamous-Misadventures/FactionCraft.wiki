@@ -16,4 +16,4 @@ Here you will find a descript on how to configure 1 entity type for use within a
 Different Faction Entity Types can be created for the same Minecraft Entity Type. For example, you could create a standard Zombie as a soldier, or a zombie with a mandatory diamond armor boost as a more rare later wave entity. It could also be used to create both different skeleton types, one with a sword and one with a bow.
 
 ## Example
-See [Faction Format](Faction-Format.md#Vanilla Example)
+See [Faction Format](Faction-Format#Vanilla Example)
