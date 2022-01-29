@@ -11,6 +11,9 @@ For modders (and streamers using CCI), several events are added that allow them 
 ### Calculate Player Strength Event
 `CalculateStrengthEvent.Player` is a subclass that also contains the Player Information.
 
+### Calculate Player Strength Event
+`CalculateStrengthEvent.Battle` is a subclass that also contains the 2 factions that will go do battle with eachother.
+
 ## Faction Raid Event
 `FactionRaidEvent`is an event posted during a faction raid. The base event is never thrown directly, three sub events exist.
 All events contain the raid itself as the sole parameter.

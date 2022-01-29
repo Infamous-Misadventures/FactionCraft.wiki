@@ -24,3 +24,13 @@ FactionCraft introduces several commands that help you test your [Datapack](Data
 - `faction`: Which faction the patrol will come from
 - `location`: a Block Position where the patrol will spawn.
 - `player`: The player where the patrol will spawn.
+- 
+## Faction Battle
+### Syntax
+`/factionbattle <faction> <faction>`
+`/factionbattle <faction> <faction> <location>`
+`/factionbattle <faction> <faction> <player>`
+### Arguments
+- `faction`: Which faction the battle will contain
+- `location`: a Block Position where the battle will be centered on.
+- `player`: The player where the battles center will be determined from.

@@ -43,6 +43,18 @@ Here you will find a description on how to configure the various Boost Types.
     - **Count**: How many items there should be in the stack. Put this to 1 for this boost.
 - **strength_adjustment**: The amount 1 application of this boost will adjust the entity's [Strength](Strength).
 
+### Mount Boost
+- **type**: `"faction_craft:mount_boost`
+- **mount**: A ResourceLocation of the entity to add as a mount.
+- **strength_adjustment**: The amount 1 application of this boost will adjust the entity's [Strength](Strength).
+- **rarity**: one of `common`, `uncommon`, `rare`, `very_rare`, `none`. See [Boost Rarity](Boosts#Rarity)
+
+### Faction Mount Boost
+Does not have a strength adjustment, as that comes from the entity definition in the faction file. 
+- **type**: `"faction_craft:faction_mount_boost`
+- **mount**: A ResourceLocation of the entity to add as a mount.
+- **rarity**: one of `common`, `uncommon`, `rare`, `very_rare`, `none`. See [Boost Rarity](Boosts#Rarity)
+
 ## Information for modders.
 Adding more Boost Providers can be done by extending the Boost class and then adding them to `BOOST_DISPATCHER` registry in FactionCraft. This can be done with a class definition as follows:
 ```java
