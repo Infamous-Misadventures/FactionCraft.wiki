@@ -1,8 +1,14 @@
-Here you will find a descript on how to configure 1 complete faction file. Be aware that many fields are optional. Leaving them out will select a sensible default, often equal to the vanilla raid.
+Here you will find a description on how to configure 1 complete faction file. Be aware that many fields are optional. Leaving them out will select a sensible default, often equal to the vanilla raid.
+
+Relations, boosts and entities are mergeable. This means that if your datapack contains a file with the same name and path, the lists will be combined into an expanded faction. Mod makers and modpack makers can use this to add mobs from other mods to the vanilla illager faction, for example.
+
 ## Fields
 - **name**: The resource location of the current file. Should be something like `namespace:filename`, where namespace is the namespace folder in which the file with this filename exists.
-- **replace**: If this file should replace all other definitions. Use this to to completely change a faction. if this is false, only boost config and entities will be joined  
+- **replace**: If this file should replace all other definitions. Use this to completely change a faction. if this is false, only relations, boost config and entities will be merged.  
 - **banner**: Optional, a banner pattern NBT that is used as the banner carried by leader mobs. See below for an example
+- **relations**: Relations this faction has with other factions. No relations are added by default. Factions without a relationship interact as they would in vanilla.
+  - **enemies**: Will attack these on sight, with the same priority as attacking the player.
+  - **allies**: Can not accidentally damage these.
 - **raid_config**: Optional, Configuration specific for a raid. Defaults to a vanilla raid configuration.
   - **name_alt**: Optional, translation for the raidbar, defaults to _event.minecraft.raid_ . Also see [Language](https://minecraft.fandom.com/wiki/Resource_Pack#Language) on Fandom site
   - **victory_alt**: Optional, translation for the victory raidbar, defaults to _event.minecraft.raid.victory_ . Also see [Language](https://minecraft.fandom.com/wiki/Resource_Pack#Language) on Fandom site
@@ -17,56 +23,18 @@ Here you will find a descript on how to configure 1 complete faction file. Be aw
   - **whitelist**: Optional, list of boosts from which entities from this faction can choose. If empty, allows all with a [rarity](Boosts#Rarity).
   - **blacklist**: Optional, list of boosts that entities from this faction can not receive.
   - **rarity_overrides**: Optional, list of boosts that should have a different rarity for entities of this faction.
+    - **boost**: the boost for which the rarity changes.
+    - **rarity**: the new rarity, irrelevant if rarity_weight is given.
+    - **rarity_weight**: a direct value instead of a rarity for the boost. 
 - **entities**: A list of [FactionEntityTypes](Faction-Entity-Type-Format.md).
 
-## Vanilla Example
-Example of `vanilla.json`. As boosts are not in vanilla, these are left out.
-```json
-{
-  "name": "minecraft:vanilla",
-  "replace": false,
-  "banner": {"id":"minecraft:white_banner","Count":1,"tag":{"HideFlags":32,"BlockEntityTag":{"Patterns":[{"Pattern":"mr","Color":9},{"Pattern":"bs","Color":8},{"Pattern":"cs","Color":7},{"Pattern":"bo","Color":8},{"Pattern":"ms","Color":15},{"Pattern":"hh","Color":8},{"Pattern":"mc","Color":8},{"Pattern":"bo","Color":15}]},"display":{"Name":{"color":"gold","translate":"block.minecraft.ominous_banner"}}}},
-  "entities": [
-    {
-      "entity_type": "minecraft:pillager",
-      "weight": 100,
-      "strength": 1,
-      "rank": "soldier",
-      "maximum_rank": "general",
-      "minimum_wave": 1
-    },
-    {
-      "entity_type": "minecraft:vindicator",
-      "weight": 80,
-      "strength": 2,
-      "rank": "soldier",
-      "maximum_rank": "leader",
-      "minimum_wave": 2
-    },
-    {
-      "entity_type": "minecraft:evoker",
-      "weight": 40,
-      "strength": 3,
-      "rank": "captain",
-      "maximum_rank": "leader",
-      "minimum_wave": 5
-    },
-    {
-      "entity_type": "minecraft:witch",
-      "weight": 40,
-      "strength": 3,
-      "rank": "captain",
-      "maximum_rank": "leader",
-      "minimum_wave": 4
-    },
-    {
-      "entity_type": "minecraft:ravager",
-      "weight": 10,
-      "strength": 4,
-      "rank": "support",
-      "maximum_rank": "support",
-      "minimum_wave": 4
-    }
-  ]
-}
-```
+## Examples
+Examples of the latest version can always be found in the 2 following locations:
+### Illager Faction
+ResourceLocation is `minecraft:illager` 
+
+[https://github.com/Patrigan/FactionCraft/blob/master/src/main/resources/data/minecraft/faction/illager.json](https://github.com/Patrigan/FactionCraft/blob/master/src/main/resources/data/minecraft/faction/illager.json)
+### Undead Faction
+ResourceLocation is `faction_craft:undead`
+
+[https://github.com/Patrigan/FactionCraft/blob/master/src/main/resources/data/faction_craft/faction/undead.json](https://github.com/Patrigan/FactionCraft/blob/master/src/main/resources/data/faction_craft/faction/undead.json)

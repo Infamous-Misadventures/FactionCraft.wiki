@@ -1,5 +1,8 @@
 Strength is the balancing number between raid targets and raid attackers. A raid will always try to match the attackers to the raidtarget's strength. However, several calculations happen to come to the final totals. Most of these numbers can be tweaked in the [Configs](FactionCraft-Config)
 
+## Strength Balance
+Strength has been balanced around the simple premise that a zombie and a villager both count as a 5. Attribute boosts are balanced towards a 1.
+
 ## Wave Strength Calculations
 The calculation of the strength of an individual wave is independent of the type of raid. It consists of several multipliers, that are added together to form the multiplier that is applied on the raid target's strength.
 - **Base Wave Multiplier**: The initial multiplier. Making this less than 1 will make all raids easier, larger than 1 will make them harder. You can leave this on 1 and control each raid target individually.

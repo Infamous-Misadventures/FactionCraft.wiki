@@ -21,16 +21,23 @@ Following Boosts have all been defined in the `minecraft` namespace. Their inten
   - *hand/diamond_sword*: Very rare, makes the unit hold a diamond sword.
   - *hand/iron_axe*: Uncommon, makes the unit hold an iron axe.
   - *hand/diamond_axe*: Very rare, makes the unit hold a diamond axe.
-- **Mount**: Lets the character ride a mount. All vanilla mount boosts have a rarity of 0. Use a rarity override to access them. 
+- **Mount**: Lets the character ride a mount. All vanilla mount boosts have a rarity of 0. Use a rarity override to access them. These mounts are NOT part of the factions.
+  - *chicken* 
   - *horse*
   - *skeleton_horse*
   - *zombie_horse*
-  - *ravager*: The only vanilla mount boost that expects the ravager to already have spawned as part of the raid. This due to the strength of the ravager.
+  - *spider*
 - **Special**: Special boosts that have a more unique effect. Usually should have none rarity.
   - *special/leather_daylight_protection*: Used to protect burning entities from the sunlight. Gives them an undroppable, unbreakable leather helmet and changes their AI to no longer flee the sun. The helmet can be replaced by an armor boost.
 
+Following boost comes from the `faction_craft` namespace, it has some more unique interaction with factions and raids.
+- **Faction Mount**: Use this for mounts that should be read from the faction file. THeéy will spawn as defined in the file and won't work if their minimum wave has not yet been reached.
+  - *faction_ravager*
+  - *faction_spider*
+
 ## Rarity
 All boosts are assigned a default rarity. This rarity translates into a weight, used with a weighted randomizer to choose which random boost to apply. Following rarities are recognized:
+- **super_common**: *Weight: 30*, should not be used for standard boosts, is made available for rarity overrides, in case a thing should be super common in a faction, but not mandatory.
 - **common**: *Weight: 10*
 - **uncommon**: *Weight: 5*
 - **rare**: *Weight: 2*

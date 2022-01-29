@@ -13,7 +13,7 @@ For the most up to date list, always refer to the contents of the .toml file.
 - **numberWavesNormal**: The number of waves for Normal difficulty. Default 4
 - **numberWavesHard**: The number of waves for Hard difficulty. Default 6
 - **waveTargetStrengthSpread** The amount the the target strength can fluctuate per wave. Default 0.1
-- **baseWaveMultiplier**: The multiplier for the target strength for the first wave. 1.0 disables Starting wave multiplier. Default 0.6
+- **baseWaveMultiplier**: The multiplier for the target strength for the first wave. 1.0 disables Starting wave multiplier. Default 1.0
 - **multiplierIncreasePerWave**: The amount the multiplier for the target strength increases per wave. 0.0 removes increase per wave. Default 0.15
 - **multiplierIncreasePerBadOmen**: The multiplier per bad omen level for the target strength. 0.0 removes increase Bad Omen impact. Default 0.1
 
