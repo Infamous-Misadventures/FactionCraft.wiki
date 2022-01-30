@@ -16,3 +16,6 @@ All mods can add their own unique stuff to this mod, by simply adding new files 
 - [FactionFormat](Faction-Format.md) describes how to create one specific faction
 - [FactionEntityTypeFormat](Faction-Entity-Type-Format.md) describes how to configure each of a faction's entities
 - [BoostFormat](Boost-Format.md) describes how to configure boosts
+
+## Folder Structure
+![](https://github.com/Patrigan/FactionCraft/blob/master/images/folderStructure.png "FactionCraft Logo")
