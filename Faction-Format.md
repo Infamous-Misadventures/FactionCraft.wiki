@@ -27,6 +27,7 @@ Relations, boosts and entities are mergeable. This means that if your datapack c
     - **rarity**: the new rarity, irrelevant if rarity_weight is given.
     - **rarity_weight**: a direct value instead of a rarity for the boost. 
 - **entities**: A list of [FactionEntityTypes](Faction-Entity-Type-Format.md).
+- **activation_advancement**: An advancement that any player on the server must have achieved before this faction becomes active.
 
 ## Examples
 Examples of the latest version can always be found in the 2 following locations:
