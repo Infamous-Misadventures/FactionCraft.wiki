@@ -11,7 +11,7 @@ Here you will find a descript on how to configure 1 entity type for use within a
   - **blacklist**: Optional, list of boosts that instances of this entity. can not receive.
   - **rarity_overrides**: Optional, list of boosts that should have a different rarity for instances of this entity.
 - **minimum_wave**: The first wave this entity type can appear in.
-- **maximum_wave**: The last wave this entity type can appear in.
+- **maximum_wave**: Optional, The last wave this entity type can appear in.
 
 ## Notes
 Different Faction Entity Types can be created for the same Minecraft Entity Type. For example, you could create a standard Zombie as a soldier, or a zombie with a mandatory diamond armor boost as a more rare later wave entity. It could also be used to create both different skeleton types, one with a sword and one with a bow.
