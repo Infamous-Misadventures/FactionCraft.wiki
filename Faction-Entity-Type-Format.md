@@ -3,7 +3,7 @@ Here you will find a descript on how to configure 1 entity type for use within a
 - **entity_type**: The resource location of an entity in the format of `namespace:location`.
 - **weight**: A number which determines how likely this entity is to appear.
 - **strength**: A number which determines the strength of one individual unit. See [Strength](Strength)
-- **rank**: One of `soldier`, `captain`, `general`, `support`, `leader`. See [Faction Ranks](Faction-Ranks).
+- **rank**: One of `soldier`, `captain`, `general`, `support`, `digger`, `leader`. See [Faction Ranks](Faction-Ranks).
 - **maximum_rank**: One of `soldier`, `captain`, `general`, `support`, `leader`. Support mobs can not promote and therefore should have `support` here. 
 - **boosts**: Configuration for how this mob can receive boosts. These 3 lists are always combined with the lists from the faction's config.
   - **mandatory**: Optional, list of boosts applied to all instances of this entity.
