@@ -31,14 +31,13 @@ Following Boosts have all been defined in the `minecraft` namespace. Their inten
 - **Special**: Special boosts that have a more unique effect. Usually should have none rarity.
   - *special/leather_daylight_protection*: Used to protect burning entities from the sunlight. Gives them an undroppable, unbreakable leather helmet and changes their AI to no longer flee the sun. The helmet can be replaced by an armor boost.
   - *special/melee_attack*: Used to give passive or ranged only entities the ability to attack in melee.
-  - *special/ai/barehanded_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids.
-
-
 
 Following boost comes from the `faction_craft` namespace, it has some more unique interaction with factions and raids.
-- **Faction Mount**: Use this for mounts that should be read from the faction file. THeéy will spawn as defined in the file and won't work if their minimum wave has not yet been reached.
+- **Faction Mount**: Use this for mounts that should be read from the faction file. Théy will spawn as defined in the file and won't work if their minimum wave has not yet been reached. These mounts will thus be part of the raid, it's recommended to use them only for agressive mounts like ravagers.
   - *faction_ravager*
   - *faction_spider*
+- **AI** : These boosts change the entity's AI by giving them new abilities.
+  - *special/ai/barehanded_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids.
 
 ## Rarity
 All boosts are assigned a default rarity. This rarity translates into a weight, used with a weighted randomizer to choose which random boost to apply. Following rarities are recognized:
