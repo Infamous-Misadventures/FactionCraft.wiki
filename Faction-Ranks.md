@@ -8,6 +8,8 @@ For now, this is only used to determine which mobs can carry a banner.
 The most common units of a faction should fall under this.
 ### Support
 Contains units that are special. For example mounts.
+### Digger
+Units able to break blocks.
 ### Captain
 Units from this rank are capable of wielding the banner and being leader of a wave and patrol.
 ### General
