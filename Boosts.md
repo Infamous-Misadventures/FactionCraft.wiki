@@ -23,19 +23,19 @@ Following Boosts have all been defined in the `minecraft` namespace. Their inten
   - *hand/iron_pickaxe*: Uncommon, makes the unit hold a pickaxe, useful to distinguish diggers.
   - *hand/diamond_axe*: Very rare, makes the unit hold a diamond axe.
 - **Mount**: Lets the character ride a mount. All vanilla mount boosts have a rarity of 0. Use a rarity override to access them. These mounts are NOT part of the factions.
-  - *chicken* 
-  - *horse*
-  - *skeleton_horse*
-  - *zombie_horse*
-  - *spider*
+  - *mount/chicken* 
+  - *mount/horse*
+  - *mount/skeleton_horse*
+  - *mount/zombie_horse*
+  - *mount/spider*
 - **Special**: Special boosts that have a more unique effect. Usually should have none rarity.
   - *special/leather_daylight_protection*: Used to protect burning entities from the sunlight. Gives them an undroppable, unbreakable leather helmet and changes their AI to no longer flee the sun. The helmet can be replaced by an armor boost.
   - *special/melee_attack*: Used to give passive or ranged only entities the ability to attack in melee.
 
 Following boost comes from the `faction_craft` namespace, it has some more unique interaction with factions and raids.
 - **Faction Mount**: Use this for mounts that should be read from the faction file. Théy will spawn as defined in the file and won't work if their minimum wave has not yet been reached. These mounts will thus be part of the raid, it's recommended to use them only for agressive mounts like ravagers.
-  - *faction_ravager*
-  - *faction_spider*
+  - *mount/faction_ravager*
+  - *mount/faction_spider*
 - **AI** : These boosts change the entity's AI by giving them new abilities.
   - *special/ai/barehanded_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids.
 
