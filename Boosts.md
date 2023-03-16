@@ -20,6 +20,7 @@ Following Boosts have all been defined in the `minecraft` namespace. Their inten
   - *hand/iron_sword*: Uncommon, makes the unit hold an iron sword.
   - *hand/diamond_sword*: Very rare, makes the unit hold a diamond sword.
   - *hand/iron_axe*: Uncommon, makes the unit hold an iron axe.
+  - *hand/iron_pickaxe*: Uncommon, makes the unit hold a pickaxe, useful to distinguish diggers.
   - *hand/diamond_axe*: Very rare, makes the unit hold a diamond axe.
 - **Mount**: Lets the character ride a mount. All vanilla mount boosts have a rarity of 0. Use a rarity override to access them. These mounts are NOT part of the factions.
   - *chicken* 
