@@ -4,7 +4,6 @@ Here you will find a descript on how to configure 1 entity type for use within a
 - **weight**: A number which determines how likely this entity is to appear.
 - **strength**: A number which determines the strength of one individual unit. See [Strength](Strength)
 - **rank**: One of `soldier`, `captain`, `general`, `support`, `digger`, `leader`. See [Faction Ranks](Faction-Ranks).
-- **maximum_rank**: One of `soldier`, `captain`, `general`, `digger`, `support`, `leader`. Support mobs can not promote and therefore should have `support` here. 
 - **boosts**: Configuration for how this mob can receive boosts. These 3 lists are always combined with the lists from the faction's config.
   - **mandatory**: Optional, list of boosts applied to all instances of this entity.
   - **whitelist**: Optional, list of boosts from which instances of this entity. can choose. If empty, allows all with a [rarity](Boosts#Rarity).
