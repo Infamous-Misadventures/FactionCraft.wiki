@@ -11,8 +11,7 @@ Here you will find a descript on how to configure 1 entity type for use within a
 - **rarity_overrides**: Optional, list of boosts that should have a different rarity for instances of this entity.
 - **wave_range"**: The range of waves this entity type can appear in.
 - **spawned_range**: Optional, the minimum and/or maximum number of times this entity type will appear in a wave.
-- **minimum_omen**: Optional, the minimum level of omen effect required for this entity type to appear in a raid.
-x- **maximum_omen**: Optional, the entity type cannot appear if the raid is initiated with a omen level.
+- **omen_range**: Optional, the minimum level of omen effect required for this entity type to appear in a raid.
 
 ## Notes
 Different Faction Entity Types can be created for the same Minecraft Entity Type. For example, you could create a standard Zombie as a soldier, or a zombie with a mandatory diamond armor boost as a more rare later wave entity. It could also be used to create both different skeleton types, one with a sword and one with a bow.
