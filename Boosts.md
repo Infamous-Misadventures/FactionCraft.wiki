@@ -38,6 +38,11 @@ Following boost comes from the `faction_craft` namespace, it has some more uniqu
   - *mount/faction_spider*
 - **AI** : These boosts change the entity's AI by giving them new abilities.
   - *special/ai/barehanded_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids.
+ - *special/ai/tool_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids. This one requires the entity to wield a tool to work.
+ - *special/ai/proper_tool_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids. This one requires the entity to wield a proper tool to work.
+ - *special/ai/shield_ai*: Makes the entity able to block incoming hits when armed with a shield in his offhand, the shield's guard can broken temporarily with axes or any weapons that would normally break shields.
+ - *special/ai/throw_healing_potion*: Makes the entity able to throw healing potions at hurt allies.
+
 
 ## Rarity
 All boosts are assigned a default rarity. This rarity translates into a weight, used with a weighted randomizer to choose which random boost to apply. Following rarities are recognized:
