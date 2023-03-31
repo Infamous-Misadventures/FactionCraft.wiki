@@ -32,6 +32,8 @@ Following Boosts have all been defined in the `minecraft` namespace. Their inten
   - *special/leather_daylight_protection*: Used to protect burning entities from the sunlight. Gives them an undroppable, unbreakable leather helmet and changes their AI to no longer flee the sun. The helmet can be replaced by an armor boost.
   - *special/melee_attack*: Used to give passive or ranged only entities the ability to attack in melee.
 
+## Factioncraft Boosts
+
 Following boost comes from the `faction_craft` namespace, it has some more unique interaction with factions and raids.
 - **Faction Mount**: Use this for mounts that should be read from the faction file. Théy will spawn as defined in the file and won't work if their minimum wave has not yet been reached. These mounts will thus be part of the raid, it's recommended to use them only for agressive mounts like ravagers.
   - *mount/faction_ravager*
@@ -42,6 +44,14 @@ Following boost comes from the `faction_craft` namespace, it has some more uniqu
   - *special/ai/proper_tool_digger_ai*: Used to make the entities able to mine blocks to reach their target, the blocks are temporarily broken and will turn back to normal after the raid ends or after a certain time outside of raids. This one requires the entity to wield a proper tool to work.
   - *special/ai/shield_ai*: Makes the entity able to block incoming hits when armed with a shield in his offhand, the shield's guard can broken temporarily with axes or any weapons that would normally break shields.
   - *special/ai/throw_healing_potion*: Makes the entity able to throw healing potions at hurt allies.
+
+## Roles
+Also located under the `faction_craft` namespace, roles could be defined as boost bundles, offering multiple and often related boosts to the entity, giving it a specific role in the wave, this is often achieved with the afromentioned AI boosts. As of now, the default roles are the following : 
+- **tank**: Gives a shield, shield AI and higher armor at the cost of less damage to the entity, experimental features need to be toggled in the config for the entity to actually use the shield, otherwise it'll only increase its armor value.
+- **bottle_healer**: Gives the entity the throw_healing_potion AI, making it able to heal surrounding allies.
+
+
+
 
 
 ## Rarity
